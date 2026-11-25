@@ -12,7 +12,7 @@ export default function ProjectsPage() {
 
     <div>
       <h1>Projects</h1>
-      <p>nothing to show here</p>
+      <p>nothing to show here so get outta here</p>
     </div>
   );
 }
