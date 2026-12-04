@@ -29,6 +29,14 @@ To learn more about Next.js, take a look at the following resources:
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
+## Project routing questions
+
+1. **Why do we await `params` in Next.js 16?** Route params are asynchronous, so we await them before using their values.
+
+2. **When do `loading.tsx` and `error.tsx` show?** `loading.tsx` appears while route content is loading. `error.tsx` appears if rendering that route throws an error.
+
+3. **Why must `error.tsx` start with `"use client"`?** Error boundaries are interactive and must be Client Components in Next.js.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.

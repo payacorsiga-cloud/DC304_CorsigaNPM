@@ -1,26 +1,25 @@
 
-// app/projects/page.tsx
-export const metadata = { title: "Projects | Corsiga" };
+import { projects } from "@/lib/projects";
+import Link from "next/link";
 
-const projects = [
-  { id: 1, name: "Math", description: "sakto ra sa utok." },
-  { id: 2, name1: "Arts", description: "my fav subject." },
-  { id: 3, name2: "Programming", description: "maka opaw T-T." },
-];
+export const metadata = {
+  title: "Projects | My Site",
+};
+
 
 export default function ProjectsPage() {
   return (
-    <div>
-      <h1>Projects</h1>
-      <p>nothing to show here so get outta here</p>
-
-      {projects.map((project) => (
-        <div key={project.id}>
-          <h2>{project.name}</h2>
-          <p>{project.description}</p>
-        </div>
-      ))}
-     
-    </div>
+    <main className="p-8">
+      <h1 className="text-2xl font-bold">Projects</h1>
+      <ul className="mt-4 space-y-2">
+        {projects.map((p) => (
+          <li key={p.slug}>
+            <Link href={`/projects/${p.slug}`} className="underline">
+              {p.name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </main>
   );
 }
