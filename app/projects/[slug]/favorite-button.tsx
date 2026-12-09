@@ -8,7 +8,7 @@ export default function FavoriteButton() {
   return (
     <button
       type="button"
-      className="mt-4 rounded border px-3 py-1"
+      className="git "
       onClick={() => setFavorited(!favorited)}
     >
       {favorited ? "Favorited" : "Add to favorites"}
